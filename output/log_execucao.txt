@@ -1,0 +1,175 @@
+=== DEMONSTRACAO DE CONVERSAO ASCII -> BINARIO ===
+Mensagem Original: UNISINOS - Redes de Computadores - Transmissao Digital 2026/2
+Total de Caracteres: 61
+Total de Bits (8 bits/char): 488
+Amostra Binaria: 01010101 01001110 01001001 01010011 01001001 01001110 01001111 01010011...
+
+=== EXECUCAO DAS SIMULACOES (CARGA DE 204776 BITS POR PONTO SNR) ===
+[Sem Codificação (NRZ) | BPSK  ] SNR= 0.0 dB | Erros= 16015/204776 | BER=7.820741e-02 | Efic=1.00 bps/Hz
+[Sem Codificação (NRZ) | BPSK  ] SNR= 2.0 dB | Erros=  7649/204776 | BER=3.735301e-02 | Efic=1.00 bps/Hz
+[Sem Codificação (NRZ) | BPSK  ] SNR= 4.0 dB | Erros=  2564/204776 | BER=1.252100e-02 | Efic=1.00 bps/Hz
+[Sem Codificação (NRZ) | BPSK  ] SNR= 6.0 dB | Erros=   486/204776 | BER=2.373325e-03 | Efic=1.00 bps/Hz
+[Sem Codificação (NRZ) | BPSK  ] SNR= 8.0 dB | Erros=    37/204776 | BER=1.806852e-04 | Efic=1.00 bps/Hz
+[Sem Codificação (NRZ) | BPSK  ] SNR=10.0 dB | Erros=     2/204776 | BER=9.766770e-06 | Efic=1.00 bps/Hz
+[Sem Codificação (NRZ) | BPSK  ] SNR=12.0 dB | Erros=     0/204776 | BER=0.000000e+00 | Efic=1.00 bps/Hz
+[Sem Codificação (NRZ) | BPSK  ] SNR=14.0 dB | Erros=     0/204776 | BER=0.000000e+00 | Efic=1.00 bps/Hz
+[Sem Codificação (NRZ) | BPSK  ] SNR=16.0 dB | Erros=     0/204776 | BER=0.000000e+00 | Efic=1.00 bps/Hz
+[Sem Codificação (NRZ) | QPSK  ] SNR= 0.0 dB | Erros= 32457/204776 | BER=1.585000e-01 | Efic=2.00 bps/Hz
+[Sem Codificação (NRZ) | QPSK  ] SNR= 2.0 dB | Erros= 21488/204776 | BER=1.049342e-01 | Efic=2.00 bps/Hz
+[Sem Codificação (NRZ) | QPSK  ] SNR= 4.0 dB | Erros= 11446/204776 | BER=5.589522e-02 | Efic=2.00 bps/Hz
+[Sem Codificação (NRZ) | QPSK  ] SNR= 6.0 dB | Erros=  4797/204776 | BER=2.342560e-02 | Efic=2.00 bps/Hz
+[Sem Codificação (NRZ) | QPSK  ] SNR= 8.0 dB | Erros=  1202/204776 | BER=5.869828e-03 | Efic=2.00 bps/Hz
+[Sem Codificação (NRZ) | QPSK  ] SNR=10.0 dB | Erros=   144/204776 | BER=7.032074e-04 | Efic=2.00 bps/Hz
+[Sem Codificação (NRZ) | QPSK  ] SNR=12.0 dB | Erros=     6/204776 | BER=2.930031e-05 | Efic=2.00 bps/Hz
+[Sem Codificação (NRZ) | QPSK  ] SNR=14.0 dB | Erros=     0/204776 | BER=0.000000e+00 | Efic=2.00 bps/Hz
+[Sem Codificação (NRZ) | QPSK  ] SNR=16.0 dB | Erros=     0/204776 | BER=0.000000e+00 | Efic=2.00 bps/Hz
+[Sem Codificação (NRZ) | 16-QAM] SNR= 0.0 dB | Erros= 59027/204776 | BER=2.882516e-01 | Efic=4.00 bps/Hz
+[Sem Codificação (NRZ) | 16-QAM] SNR= 2.0 dB | Erros= 49067/204776 | BER=2.396130e-01 | Efic=4.00 bps/Hz
+[Sem Codificação (NRZ) | 16-QAM] SNR= 4.0 dB | Erros= 38802/204776 | BER=1.894851e-01 | Efic=4.00 bps/Hz
+[Sem Codificação (NRZ) | 16-QAM] SNR= 6.0 dB | Erros= 29064/204776 | BER=1.419307e-01 | Efic=4.00 bps/Hz
+[Sem Codificação (NRZ) | 16-QAM] SNR= 8.0 dB | Erros= 20382/204776 | BER=9.953315e-02 | Efic=4.00 bps/Hz
+[Sem Codificação (NRZ) | 16-QAM] SNR=10.0 dB | Erros= 12238/204776 | BER=5.976286e-02 | Efic=4.00 bps/Hz
+[Sem Codificação (NRZ) | 16-QAM] SNR=12.0 dB | Erros=  5706/204776 | BER=2.786459e-02 | Efic=4.00 bps/Hz
+[Sem Codificação (NRZ) | 16-QAM] SNR=14.0 dB | Erros=  1938/204776 | BER=9.464000e-03 | Efic=4.00 bps/Hz
+[Sem Codificação (NRZ) | 16-QAM] SNR=16.0 dB | Erros=   371/204776 | BER=1.811736e-03 | Efic=4.00 bps/Hz
+[Manchester           | BPSK  ] SNR= 0.0 dB | Erros= 14211/204776 | BER=6.939778e-02 | Efic=0.50 bps/Hz
+[Manchester           | BPSK  ] SNR= 2.0 dB | Erros=  6660/204776 | BER=3.252334e-02 | Efic=0.50 bps/Hz
+[Manchester           | BPSK  ] SNR= 4.0 dB | Erros=  2204/204776 | BER=1.076298e-02 | Efic=0.50 bps/Hz
+[Manchester           | BPSK  ] SNR= 6.0 dB | Erros=   425/204776 | BER=2.075439e-03 | Efic=0.50 bps/Hz
+[Manchester           | BPSK  ] SNR= 8.0 dB | Erros=    36/204776 | BER=1.758019e-04 | Efic=0.50 bps/Hz
+[Manchester           | BPSK  ] SNR=10.0 dB | Erros=     1/204776 | BER=4.883385e-06 | Efic=0.50 bps/Hz
+[Manchester           | BPSK  ] SNR=12.0 dB | Erros=     0/204776 | BER=0.000000e+00 | Efic=0.50 bps/Hz
+[Manchester           | BPSK  ] SNR=14.0 dB | Erros=     0/204776 | BER=0.000000e+00 | Efic=0.50 bps/Hz
+[Manchester           | BPSK  ] SNR=16.0 dB | Erros=     0/204776 | BER=0.000000e+00 | Efic=0.50 bps/Hz
+[Manchester           | QPSK  ] SNR= 0.0 dB | Erros= 29193/204776 | BER=1.425607e-01 | Efic=1.00 bps/Hz
+[Manchester           | QPSK  ] SNR= 2.0 dB | Erros= 19091/204776 | BER=9.322870e-02 | Efic=1.00 bps/Hz
+[Manchester           | QPSK  ] SNR= 4.0 dB | Erros= 10295/204776 | BER=5.027445e-02 | Efic=1.00 bps/Hz
+[Manchester           | QPSK  ] SNR= 6.0 dB | Erros=  4196/204776 | BER=2.049068e-02 | Efic=1.00 bps/Hz
+[Manchester           | QPSK  ] SNR= 8.0 dB | Erros=  1075/204776 | BER=5.249639e-03 | Efic=1.00 bps/Hz
+[Manchester           | QPSK  ] SNR=10.0 dB | Erros=   139/204776 | BER=6.787905e-04 | Efic=1.00 bps/Hz
+[Manchester           | QPSK  ] SNR=12.0 dB | Erros=     9/204776 | BER=4.395046e-05 | Efic=1.00 bps/Hz
+[Manchester           | QPSK  ] SNR=14.0 dB | Erros=     0/204776 | BER=0.000000e+00 | Efic=1.00 bps/Hz
+[Manchester           | QPSK  ] SNR=16.0 dB | Erros=     0/204776 | BER=0.000000e+00 | Efic=1.00 bps/Hz
+[Manchester           | 16-QAM] SNR= 0.0 dB | Erros= 40156/204776 | BER=1.960972e-01 | Efic=2.00 bps/Hz
+[Manchester           | 16-QAM] SNR= 2.0 dB | Erros= 31345/204776 | BER=1.530697e-01 | Efic=2.00 bps/Hz
+[Manchester           | 16-QAM] SNR= 4.0 dB | Erros= 23442/204776 | BER=1.144763e-01 | Efic=2.00 bps/Hz
+[Manchester           | 16-QAM] SNR= 6.0 dB | Erros= 17379/204776 | BER=8.486834e-02 | Efic=2.00 bps/Hz
+[Manchester           | 16-QAM] SNR= 8.0 dB | Erros= 11777/204776 | BER=5.751162e-02 | Efic=2.00 bps/Hz
+[Manchester           | 16-QAM] SNR=10.0 dB | Erros=  7109/204776 | BER=3.471598e-02 | Efic=2.00 bps/Hz
+[Manchester           | 16-QAM] SNR=12.0 dB | Erros=  3325/204776 | BER=1.623725e-02 | Efic=2.00 bps/Hz
+[Manchester           | 16-QAM] SNR=14.0 dB | Erros=  1118/204776 | BER=5.459624e-03 | Efic=2.00 bps/Hz
+[Manchester           | 16-QAM] SNR=16.0 dB | Erros=   226/204776 | BER=1.103645e-03 | Efic=2.00 bps/Hz
+[AMI Bipolar          | BPSK  ] SNR= 0.0 dB | Erros= 23894/204776 | BER=1.166836e-01 | Efic=0.50 bps/Hz
+[AMI Bipolar          | BPSK  ] SNR= 2.0 dB | Erros= 11763/204776 | BER=5.744326e-02 | Efic=0.50 bps/Hz
+[AMI Bipolar          | BPSK  ] SNR= 4.0 dB | Erros=  3980/204776 | BER=1.943587e-02 | Efic=0.50 bps/Hz
+[AMI Bipolar          | BPSK  ] SNR= 6.0 dB | Erros=   781/204776 | BER=3.813924e-03 | Efic=0.50 bps/Hz
+[AMI Bipolar          | BPSK  ] SNR= 8.0 dB | Erros=    61/204776 | BER=2.978865e-04 | Efic=0.50 bps/Hz
+[AMI Bipolar          | BPSK  ] SNR=10.0 dB | Erros=     0/204776 | BER=0.000000e+00 | Efic=0.50 bps/Hz
+[AMI Bipolar          | BPSK  ] SNR=12.0 dB | Erros=     0/204776 | BER=0.000000e+00 | Efic=0.50 bps/Hz
+[AMI Bipolar          | BPSK  ] SNR=14.0 dB | Erros=     0/204776 | BER=0.000000e+00 | Efic=0.50 bps/Hz
+[AMI Bipolar          | BPSK  ] SNR=16.0 dB | Erros=     0/204776 | BER=0.000000e+00 | Efic=0.50 bps/Hz
+[AMI Bipolar          | QPSK  ] SNR= 0.0 dB | Erros= 45458/204776 | BER=2.219889e-01 | Efic=1.00 bps/Hz
+[AMI Bipolar          | QPSK  ] SNR= 2.0 dB | Erros= 30890/204776 | BER=1.508478e-01 | Efic=1.00 bps/Hz
+[AMI Bipolar          | QPSK  ] SNR= 4.0 dB | Erros= 17400/204776 | BER=8.497090e-02 | Efic=1.00 bps/Hz
+[AMI Bipolar          | QPSK  ] SNR= 6.0 dB | Erros=  7261/204776 | BER=3.545826e-02 | Efic=1.00 bps/Hz
+[AMI Bipolar          | QPSK  ] SNR= 8.0 dB | Erros=  1927/204776 | BER=9.410282e-03 | Efic=1.00 bps/Hz
+[AMI Bipolar          | QPSK  ] SNR=10.0 dB | Erros=   244/204776 | BER=1.191546e-03 | Efic=1.00 bps/Hz
+[AMI Bipolar          | QPSK  ] SNR=12.0 dB | Erros=     9/204776 | BER=4.395046e-05 | Efic=1.00 bps/Hz
+[AMI Bipolar          | QPSK  ] SNR=14.0 dB | Erros=     0/204776 | BER=0.000000e+00 | Efic=1.00 bps/Hz
+[AMI Bipolar          | QPSK  ] SNR=16.0 dB | Erros=     0/204776 | BER=0.000000e+00 | Efic=1.00 bps/Hz
+[AMI Bipolar          | 16-QAM] SNR= 0.0 dB | Erros= 52859/204776 | BER=2.581308e-01 | Efic=2.00 bps/Hz
+[AMI Bipolar          | 16-QAM] SNR= 2.0 dB | Erros= 46430/204776 | BER=2.267356e-01 | Efic=2.00 bps/Hz
+[AMI Bipolar          | 16-QAM] SNR= 4.0 dB | Erros= 37960/204776 | BER=1.853733e-01 | Efic=2.00 bps/Hz
+[AMI Bipolar          | 16-QAM] SNR= 6.0 dB | Erros= 29891/204776 | BER=1.459693e-01 | Efic=2.00 bps/Hz
+[AMI Bipolar          | 16-QAM] SNR= 8.0 dB | Erros= 20878/204776 | BER=1.019553e-01 | Efic=2.00 bps/Hz
+[AMI Bipolar          | 16-QAM] SNR=10.0 dB | Erros= 12567/204776 | BER=6.136950e-02 | Efic=2.00 bps/Hz
+[AMI Bipolar          | 16-QAM] SNR=12.0 dB | Erros=  6004/204776 | BER=2.931984e-02 | Efic=2.00 bps/Hz
+[AMI Bipolar          | 16-QAM] SNR=14.0 dB | Erros=  1977/204776 | BER=9.654452e-03 | Efic=2.00 bps/Hz
+[AMI Bipolar          | 16-QAM] SNR=16.0 dB | Erros=   414/204776 | BER=2.021721e-03 | Efic=2.00 bps/Hz
+
+====================================================================================================
+TABELA CONSOLIDADA DE RESULTADOS (BER x SNR x EFICIENCIA ESPECTRAL)
+====================================================================================================
+Codificacao            | Modulacao | SNR    | TotalBits  | Erros      | BER          | Efic(b/s/Hz)
+----------------------------------------------------------------------------------------------------
+Sem Codificação (NRZ)  | BPSK     |  0.0 dB | 204776     | 16015      | 7.820741e-02 | 1.00        
+Sem Codificação (NRZ)  | BPSK     |  2.0 dB | 204776     | 7649       | 3.735301e-02 | 1.00        
+Sem Codificação (NRZ)  | BPSK     |  4.0 dB | 204776     | 2564       | 1.252100e-02 | 1.00        
+Sem Codificação (NRZ)  | BPSK     |  6.0 dB | 204776     | 486        | 2.373325e-03 | 1.00        
+Sem Codificação (NRZ)  | BPSK     |  8.0 dB | 204776     | 37         | 1.806852e-04 | 1.00        
+Sem Codificação (NRZ)  | BPSK     | 10.0 dB | 204776     | 2          | 9.766770e-06 | 1.00        
+Sem Codificação (NRZ)  | BPSK     | 12.0 dB | 204776     | 0          | 0.000000e+00 | 1.00        
+Sem Codificação (NRZ)  | BPSK     | 14.0 dB | 204776     | 0          | 0.000000e+00 | 1.00        
+Sem Codificação (NRZ)  | BPSK     | 16.0 dB | 204776     | 0          | 0.000000e+00 | 1.00        
+Sem Codificação (NRZ)  | QPSK     |  0.0 dB | 204776     | 32457      | 1.585000e-01 | 2.00        
+Sem Codificação (NRZ)  | QPSK     |  2.0 dB | 204776     | 21488      | 1.049342e-01 | 2.00        
+Sem Codificação (NRZ)  | QPSK     |  4.0 dB | 204776     | 11446      | 5.589522e-02 | 2.00        
+Sem Codificação (NRZ)  | QPSK     |  6.0 dB | 204776     | 4797       | 2.342560e-02 | 2.00        
+Sem Codificação (NRZ)  | QPSK     |  8.0 dB | 204776     | 1202       | 5.869828e-03 | 2.00        
+Sem Codificação (NRZ)  | QPSK     | 10.0 dB | 204776     | 144        | 7.032074e-04 | 2.00        
+Sem Codificação (NRZ)  | QPSK     | 12.0 dB | 204776     | 6          | 2.930031e-05 | 2.00        
+Sem Codificação (NRZ)  | QPSK     | 14.0 dB | 204776     | 0          | 0.000000e+00 | 2.00        
+Sem Codificação (NRZ)  | QPSK     | 16.0 dB | 204776     | 0          | 0.000000e+00 | 2.00        
+Sem Codificação (NRZ)  | 16-QAM   |  0.0 dB | 204776     | 59027      | 2.882516e-01 | 4.00        
+Sem Codificação (NRZ)  | 16-QAM   |  2.0 dB | 204776     | 49067      | 2.396130e-01 | 4.00        
+Sem Codificação (NRZ)  | 16-QAM   |  4.0 dB | 204776     | 38802      | 1.894851e-01 | 4.00        
+Sem Codificação (NRZ)  | 16-QAM   |  6.0 dB | 204776     | 29064      | 1.419307e-01 | 4.00        
+Sem Codificação (NRZ)  | 16-QAM   |  8.0 dB | 204776     | 20382      | 9.953315e-02 | 4.00        
+Sem Codificação (NRZ)  | 16-QAM   | 10.0 dB | 204776     | 12238      | 5.976286e-02 | 4.00        
+Sem Codificação (NRZ)  | 16-QAM   | 12.0 dB | 204776     | 5706       | 2.786459e-02 | 4.00        
+Sem Codificação (NRZ)  | 16-QAM   | 14.0 dB | 204776     | 1938       | 9.464000e-03 | 4.00        
+Sem Codificação (NRZ)  | 16-QAM   | 16.0 dB | 204776     | 371        | 1.811736e-03 | 4.00        
+Manchester             | BPSK     |  0.0 dB | 204776     | 14211      | 6.939778e-02 | 0.50        
+Manchester             | BPSK     |  2.0 dB | 204776     | 6660       | 3.252334e-02 | 0.50        
+Manchester             | BPSK     |  4.0 dB | 204776     | 2204       | 1.076298e-02 | 0.50        
+Manchester             | BPSK     |  6.0 dB | 204776     | 425        | 2.075439e-03 | 0.50        
+Manchester             | BPSK     |  8.0 dB | 204776     | 36         | 1.758019e-04 | 0.50        
+Manchester             | BPSK     | 10.0 dB | 204776     | 1          | 4.883385e-06 | 0.50        
+Manchester             | BPSK     | 12.0 dB | 204776     | 0          | 0.000000e+00 | 0.50        
+Manchester             | BPSK     | 14.0 dB | 204776     | 0          | 0.000000e+00 | 0.50        
+Manchester             | BPSK     | 16.0 dB | 204776     | 0          | 0.000000e+00 | 0.50        
+Manchester             | QPSK     |  0.0 dB | 204776     | 29193      | 1.425607e-01 | 1.00        
+Manchester             | QPSK     |  2.0 dB | 204776     | 19091      | 9.322870e-02 | 1.00        
+Manchester             | QPSK     |  4.0 dB | 204776     | 10295      | 5.027445e-02 | 1.00        
+Manchester             | QPSK     |  6.0 dB | 204776     | 4196       | 2.049068e-02 | 1.00        
+Manchester             | QPSK     |  8.0 dB | 204776     | 1075       | 5.249639e-03 | 1.00        
+Manchester             | QPSK     | 10.0 dB | 204776     | 139        | 6.787905e-04 | 1.00        
+Manchester             | QPSK     | 12.0 dB | 204776     | 9          | 4.395046e-05 | 1.00        
+Manchester             | QPSK     | 14.0 dB | 204776     | 0          | 0.000000e+00 | 1.00        
+Manchester             | QPSK     | 16.0 dB | 204776     | 0          | 0.000000e+00 | 1.00        
+Manchester             | 16-QAM   |  0.0 dB | 204776     | 40156      | 1.960972e-01 | 2.00        
+Manchester             | 16-QAM   |  2.0 dB | 204776     | 31345      | 1.530697e-01 | 2.00        
+Manchester             | 16-QAM   |  4.0 dB | 204776     | 23442      | 1.144763e-01 | 2.00        
+Manchester             | 16-QAM   |  6.0 dB | 204776     | 17379      | 8.486834e-02 | 2.00        
+Manchester             | 16-QAM   |  8.0 dB | 204776     | 11777      | 5.751162e-02 | 2.00        
+Manchester             | 16-QAM   | 10.0 dB | 204776     | 7109       | 3.471598e-02 | 2.00        
+Manchester             | 16-QAM   | 12.0 dB | 204776     | 3325       | 1.623725e-02 | 2.00        
+Manchester             | 16-QAM   | 14.0 dB | 204776     | 1118       | 5.459624e-03 | 2.00        
+Manchester             | 16-QAM   | 16.0 dB | 204776     | 226        | 1.103645e-03 | 2.00        
+AMI Bipolar            | BPSK     |  0.0 dB | 204776     | 23894      | 1.166836e-01 | 0.50        
+AMI Bipolar            | BPSK     |  2.0 dB | 204776     | 11763      | 5.744326e-02 | 0.50        
+AMI Bipolar            | BPSK     |  4.0 dB | 204776     | 3980       | 1.943587e-02 | 0.50        
+AMI Bipolar            | BPSK     |  6.0 dB | 204776     | 781        | 3.813924e-03 | 0.50        
+AMI Bipolar            | BPSK     |  8.0 dB | 204776     | 61         | 2.978865e-04 | 0.50        
+AMI Bipolar            | BPSK     | 10.0 dB | 204776     | 0          | 0.000000e+00 | 0.50        
+AMI Bipolar            | BPSK     | 12.0 dB | 204776     | 0          | 0.000000e+00 | 0.50        
+AMI Bipolar            | BPSK     | 14.0 dB | 204776     | 0          | 0.000000e+00 | 0.50        
+AMI Bipolar            | BPSK     | 16.0 dB | 204776     | 0          | 0.000000e+00 | 0.50        
+AMI Bipolar            | QPSK     |  0.0 dB | 204776     | 45458      | 2.219889e-01 | 1.00        
+AMI Bipolar            | QPSK     |  2.0 dB | 204776     | 30890      | 1.508478e-01 | 1.00        
+AMI Bipolar            | QPSK     |  4.0 dB | 204776     | 17400      | 8.497090e-02 | 1.00        
+AMI Bipolar            | QPSK     |  6.0 dB | 204776     | 7261       | 3.545826e-02 | 1.00        
+AMI Bipolar            | QPSK     |  8.0 dB | 204776     | 1927       | 9.410282e-03 | 1.00        
+AMI Bipolar            | QPSK     | 10.0 dB | 204776     | 244        | 1.191546e-03 | 1.00        
+AMI Bipolar            | QPSK     | 12.0 dB | 204776     | 9          | 4.395046e-05 | 1.00        
+AMI Bipolar            | QPSK     | 14.0 dB | 204776     | 0          | 0.000000e+00 | 1.00        
+AMI Bipolar            | QPSK     | 16.0 dB | 204776     | 0          | 0.000000e+00 | 1.00        
+AMI Bipolar            | 16-QAM   |  0.0 dB | 204776     | 52859      | 2.581308e-01 | 2.00        
+AMI Bipolar            | 16-QAM   |  2.0 dB | 204776     | 46430      | 2.267356e-01 | 2.00        
+AMI Bipolar            | 16-QAM   |  4.0 dB | 204776     | 37960      | 1.853733e-01 | 2.00        
+AMI Bipolar            | 16-QAM   |  6.0 dB | 204776     | 29891      | 1.459693e-01 | 2.00        
+AMI Bipolar            | 16-QAM   |  8.0 dB | 204776     | 20878      | 1.019553e-01 | 2.00        
+AMI Bipolar            | 16-QAM   | 10.0 dB | 204776     | 12567      | 6.136950e-02 | 2.00        
+AMI Bipolar            | 16-QAM   | 12.0 dB | 204776     | 6004       | 2.931984e-02 | 2.00        
+AMI Bipolar            | 16-QAM   | 14.0 dB | 204776     | 1977       | 9.654452e-03 | 2.00        
+AMI Bipolar            | 16-QAM   | 16.0 dB | 204776     | 414        | 2.021721e-03 | 2.00        

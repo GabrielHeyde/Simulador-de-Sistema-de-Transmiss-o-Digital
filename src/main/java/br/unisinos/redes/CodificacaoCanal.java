@@ -1,12 +1,20 @@
 package br.unisinos.redes;
 
 public interface CodificacaoCanal {
+    // Codifica vetor de bits para transmissão no canal.
     int[] codificar(int[] bits);
+
+    // Decodifica sinais recebidos de volta para bits.
     int[] decodificar(int[] dadosCodificados);
+
+    // Retorna o nome da técnica de codificação.
     String getNome();
+
+    // Retorna a taxa de codificação do esquema.
     double getTaxaCodificacao();
 
     class SemCodificacao implements CodificacaoCanal {
+        // Copia os bits originais sem alteração.
         @Override
         public int[] codificar(int[] bits) {
             int[] copia = new int[bits.length];
@@ -14,6 +22,7 @@ public interface CodificacaoCanal {
             return copia;
         }
 
+        // Retorna os bits recebidos sem alteração.
         @Override
         public int[] decodificar(int[] dadosCodificados) {
             int[] copia = new int[dadosCodificados.length];
@@ -21,11 +30,13 @@ public interface CodificacaoCanal {
             return copia;
         }
 
+        // Retorna o nome do esquema NRZ.
         @Override
         public String getNome() {
             return "Sem Codificação (NRZ)";
         }
 
+        // Retorna taxa unitária sem redundância.
         @Override
         public double getTaxaCodificacao() {
             return 1.0;
@@ -33,6 +44,7 @@ public interface CodificacaoCanal {
     }
 
     class Manchester implements CodificacaoCanal {
+        // Converte cada bit em transição de dois sinais.
         @Override
         public int[] codificar(int[] bits) {
             int[] codificado = new int[bits.length * 2];
@@ -48,6 +60,7 @@ public interface CodificacaoCanal {
             return codificado;
         }
 
+        // Recupera bits originais a partir das transições Manchester.
         @Override
         public int[] decodificar(int[] dadosCodificados) {
             int totalBits = dadosCodificados.length / 2;
@@ -64,11 +77,13 @@ public interface CodificacaoCanal {
             return decodificado;
         }
 
+        // Retorna o nome da codificação Manchester.
         @Override
         public String getNome() {
             return "Manchester";
         }
 
+        // Retorna taxa de codificação pela metade.
         @Override
         public double getTaxaCodificacao() {
             return 0.5;
@@ -76,6 +91,7 @@ public interface CodificacaoCanal {
     }
 
     class AMI implements CodificacaoCanal {
+        // Codifica bits alternando a polaridade dos uns.
         @Override
         public int[] codificar(int[] bits) {
             int[] codificado = new int[bits.length * 2];
@@ -100,6 +116,7 @@ public interface CodificacaoCanal {
             return codificado;
         }
 
+        // Decodifica pares bipolares de volta para bits.
         @Override
         public int[] decodificar(int[] dadosCodificados) {
             int totalBits = dadosCodificados.length / 2;
@@ -113,11 +130,13 @@ public interface CodificacaoCanal {
             return decodificado;
         }
 
+        // Retorna o nome da codificação AMI Bipolar.
         @Override
         public String getNome() {
             return "AMI Bipolar";
         }
 
+        // Retorna taxa de codificação pela metade.
         @Override
         public double getTaxaCodificacao() {
             return 0.5;

@@ -17,6 +17,7 @@ import java.util.Locale;
 
 public class Main {
 
+    // Repete a mensagem base para ampliar amostra estatística.
     private static String gerarCargaMensagem(String mensagemBase, int repeticoes) {
         StringBuilder sb = new StringBuilder();
         for (int i = 0; i < repeticoes; i++) {
@@ -28,6 +29,7 @@ public class Main {
         return sb.toString();
     }
 
+    // Configura cenários, executa simulações e gera relatórios.
     public static void main(String[] args) {
         String mensagemBase = "UNISINOS - Redes de Computadores - Transmissao Digital 2026/2";
         String mensagemSimulacao = gerarCargaMensagem(mensagemBase, 400);

@@ -1,31 +1,44 @@
 package br.unisinos.redes;
 
 public interface ModulacaoDigital {
+    // Mapeia bits em símbolos complexos na constelação.
     SimboloComplexo[] modular(int[] bits);
+
+    // Recupera bits a partir dos símbolos recebidos.
     int[] demodular(SimboloComplexo[] simbolos, int totalBitsEsperados);
+
+    // Retorna o nome da modulação digital.
     String getNome();
+
+    // Retorna quantidade de bits por símbolo.
     int getBitsPorSimbolo();
+
+    // Retorna a eficiência espectral teórica da modulação.
     double getEficienciaEspectral();
 
     class SimboloComplexo {
         private final double i;
         private final double q;
 
+        // Inicializa coordenadas em fase e quadratura.
         public SimboloComplexo(double i, double q) {
             this.i = i;
             this.q = q;
         }
 
+        // Retorna a componente em fase I.
         public double getI() {
             return i;
         }
 
+        // Retorna a componente em quadratura Q.
         public double getQ() {
             return q;
         }
     }
 
     class BPSK implements ModulacaoDigital {
+        // Mapeia cada bit em fase positiva ou negativa.
         @Override
         public SimboloComplexo[] modular(int[] bits) {
             SimboloComplexo[] simbolos = new SimboloComplexo[bits.length];
@@ -36,6 +49,7 @@ public interface ModulacaoDigital {
             return simbolos;
         }
 
+        // Decide cada bit pelo sinal do eixo I.
         @Override
         public int[] demodular(SimboloComplexo[] simbolos, int totalBitsEsperados) {
             int[] bits = new int[totalBitsEsperados];
@@ -45,16 +59,19 @@ public interface ModulacaoDigital {
             return bits;
         }
 
+        // Retorna o nome da modulação BPSK.
         @Override
         public String getNome() {
             return "BPSK";
         }
 
+        // Retorna um bit por símbolo transmitido.
         @Override
         public int getBitsPorSimbolo() {
             return 1;
         }
 
+        // Retorna eficiência espectral base do BPSK.
         @Override
         public double getEficienciaEspectral() {
             return 1.0;
@@ -64,6 +81,7 @@ public interface ModulacaoDigital {
     class QPSK implements ModulacaoDigital {
         private static final double FATOR_NORMALIZACAO = 1.0 / Math.sqrt(2.0);
 
+        // Agrupa dois bits por símbolo nos quatro quadrantes.
         @Override
         public SimboloComplexo[] modular(int[] bits) {
             int numSimbolos = (int) Math.ceil(bits.length / 2.0);
@@ -80,6 +98,7 @@ public interface ModulacaoDigital {
             return simbolos;
         }
 
+        // Extrai dois bits pelos sinais de I e Q.
         @Override
         public int[] demodular(SimboloComplexo[] simbolos, int totalBitsEsperados) {
             int[] bits = new int[totalBitsEsperados];
@@ -96,16 +115,19 @@ public interface ModulacaoDigital {
             return bits;
         }
 
+        // Retorna o nome da modulação QPSK.
         @Override
         public String getNome() {
             return "QPSK";
         }
 
+        // Retorna dois bits por símbolo transmitido.
         @Override
         public int getBitsPorSimbolo() {
             return 2;
         }
 
+        // Retorna eficiência espectral base do QPSK.
         @Override
         public double getEficienciaEspectral() {
             return 2.0;
@@ -115,6 +137,7 @@ public interface ModulacaoDigital {
     class QAM16 implements ModulacaoDigital {
         private static final double FATOR_NORMALIZACAO = 1.0 / Math.sqrt(10.0);
 
+        // Converte dois bits em um nível normalizado.
         private double mapearDoisBitsParaNivel(int b0, int b1) {
             if (b0 == 0 && b1 == 0) {
                 return -3.0 * FATOR_NORMALIZACAO;
@@ -127,6 +150,7 @@ public interface ModulacaoDigital {
             }
         }
 
+        // Recupera dois bits usando limiares de decisão.
         private int[] mapearNivelParaDoisBits(double valor) {
             double nivel = valor / FATOR_NORMALIZACAO;
             if (nivel < -2.0) {
@@ -140,6 +164,7 @@ public interface ModulacaoDigital {
             }
         }
 
+        // Mapeia quatro bits por símbolo na grade 16-QAM.
         @Override
         public SimboloComplexo[] modular(int[] bits) {
             int numSimbolos = (int) Math.ceil(bits.length / 4.0);
@@ -158,6 +183,7 @@ public interface ModulacaoDigital {
             return simbolos;
         }
 
+        // Demodula quatro bits por símbolo nos dois eixos.
         @Override
         public int[] demodular(SimboloComplexo[] simbolos, int totalBitsEsperados) {
             int[] bits = new int[totalBitsEsperados];
@@ -175,16 +201,19 @@ public interface ModulacaoDigital {
             return bits;
         }
 
+        // Retorna o nome da modulação 16-QAM.
         @Override
         public String getNome() {
             return "16-QAM";
         }
 
+        // Retorna quatro bits por símbolo transmitido.
         @Override
         public int getBitsPorSimbolo() {
             return 4;
         }
 
+        // Retorna eficiência espectral base do 16-QAM.
         @Override
         public double getEficienciaEspectral() {
             return 4.0;

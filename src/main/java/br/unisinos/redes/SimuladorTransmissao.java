@@ -7,11 +7,13 @@ public class SimuladorTransmissao {
     private final ConversorAscii conversorAscii;
     private final CanalAWGN canalAWGN;
 
+    // Inicializa conversor ASCII e canal com ruído.
     public SimuladorTransmissao(long sementeRuido) {
         this.conversorAscii = new ConversorAscii();
         this.canalAWGN = new CanalAWGN(sementeRuido);
     }
 
+    // Executa todo o enlace digital e calcula métricas.
     public ResultadoSimulacao executar(String mensagemAscii,
                                        CodificacaoCanal codificador,
                                        ModulacaoDigital modulador,
@@ -45,6 +47,7 @@ public class SimuladorTransmissao {
         );
     }
 
+    // Conta quantos bits divergiram entre entrada e saída.
     private int contarErrosBits(int[] bitsOriginais, int[] bitsRecebidos) {
         int tamanho = Math.min(bitsOriginais.length, bitsRecebidos.length);
         int erros = 0;
@@ -56,11 +59,13 @@ public class SimuladorTransmissao {
         return erros;
     }
 
+    // Retorna a instância do conversor ASCII.
     public ConversorAscii getConversorAscii() {
         return conversorAscii;
     }
 
     public static class ConversorAscii {
+        // Converte cada caractere ASCII em oito bits.
         public int[] textoParaBits(String mensagem) {
             byte[] bytes = mensagem.getBytes(StandardCharsets.US_ASCII);
             int[] bits = new int[bytes.length * 8];
@@ -74,6 +79,7 @@ public class SimuladorTransmissao {
             return bits;
         }
 
+        // Reconstrói texto ASCII a partir dos bits.
         public String bitsParaTexto(int[] bits) {
             int totalBytes = bits.length / 8;
             byte[] bytes = new byte[totalBytes];
@@ -88,6 +94,7 @@ public class SimuladorTransmissao {
             return new String(bytes, StandardCharsets.US_ASCII);
         }
 
+        // Formata amostra de bits em grupos de oito.
         public String formatarBits(int[] bits, int limite) {
             StringBuilder sb = new StringBuilder();
             int max = Math.min(bits.length, limite);
@@ -115,6 +122,7 @@ public class SimuladorTransmissao {
         private final int totalSimbolosTransmitidos;
         private final String mensagemRecuperadaAmostra;
 
+        // Armazena todas as métricas de uma execução.
         public ResultadoSimulacao(String nomeCodificacao,
                                   String nomeModulacao,
                                   double snrDb,
@@ -135,42 +143,52 @@ public class SimuladorTransmissao {
             this.mensagemRecuperadaAmostra = mensagemRecuperadaAmostra;
         }
 
+        // Retorna o nome da codificação utilizada.
         public String getNomeCodificacao() {
             return nomeCodificacao;
         }
 
+        // Retorna o nome da modulação utilizada.
         public String getNomeModulacao() {
             return nomeModulacao;
         }
 
+        // Combina nomes da codificação e da modulação.
         public String getChaveEsquema() {
             return nomeCodificacao + " + " + nomeModulacao;
         }
 
+        // Retorna a SNR simulada em decibéis.
         public double getSnrDb() {
             return snrDb;
         }
 
+        // Retorna o total de bits transmitidos.
         public int getTotalBits() {
             return totalBits;
         }
 
+        // Retorna a quantidade de bits com erro.
         public int getBitsErrados() {
             return bitsErrados;
         }
 
+        // Retorna a taxa de erro de bits.
         public double getBer() {
             return ber;
         }
 
+        // Retorna a eficiência espectral efetiva do esquema.
         public double getEficienciaEspectralEfetiva() {
             return eficienciaEspectralEfetiva;
         }
 
+        // Retorna o total de símbolos enviados no canal.
         public int getTotalSimbolosTransmitidos() {
             return totalSimbolosTransmitidos;
         }
 
+        // Retorna trecho da mensagem recuperada no receptor.
         public String getMensagemRecuperadaAmostra() {
             return mensagemRecuperadaAmostra;
         }

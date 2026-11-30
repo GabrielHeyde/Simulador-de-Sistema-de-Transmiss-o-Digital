@@ -27,6 +27,7 @@ import java.util.Map;
 public class GeradorRelatorio {
     private final String diretorioSaida;
 
+    // Cria o diretório de saída caso não exista.
     public GeradorRelatorio(String diretorioSaida) {
         this.diretorioSaida = diretorioSaida;
         File dir = new File(diretorioSaida);
@@ -35,6 +36,7 @@ public class GeradorRelatorio {
         }
     }
 
+    // Exporta os resultados numéricos para arquivo CSV.
     public void exportarCSV(List<ResultadoSimulacao> resultados, String nomeArquivo) throws IOException {
         File arquivo = new File(diretorioSaida, nomeArquivo);
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(arquivo, StandardCharsets.UTF_8))) {
@@ -53,6 +55,7 @@ public class GeradorRelatorio {
         }
     }
 
+    // Salva log detalhado e tabela consolidada em texto.
     public void exportarLogTexto(List<ResultadoSimulacao> resultados, String logDetalhado, String nomeArquivo) throws IOException {
         File arquivo = new File(diretorioSaida, nomeArquivo);
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(arquivo, StandardCharsets.UTF_8))) {
@@ -76,6 +79,7 @@ public class GeradorRelatorio {
         }
     }
 
+    // Gera gráfico logarítmico de BER por SNR.
     public void gerarGraficoBerPorEsquema(List<ResultadoSimulacao> resultados,
                                           String filtroCodificacao,
                                           String titulo,
@@ -125,6 +129,7 @@ public class GeradorRelatorio {
         ChartUtils.saveChartAsPNG(arquivo, chart, 1000, 650);
     }
 
+    // Gera gráfico de barras da eficiência espectral.
     public void gerarGraficoEficienciaEspectral(List<ResultadoSimulacao> resultados, String nomeArquivoPng) throws IOException {
         DefaultCategoryDataset dataset = new DefaultCategoryDataset();
         Map<String, Double> eficienciasUnicas = new LinkedHashMap<>();

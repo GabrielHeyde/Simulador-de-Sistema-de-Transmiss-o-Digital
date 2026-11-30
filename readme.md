@@ -8,7 +8,7 @@
 
 ## 1. Visão Geral do Projeto
 
-Este projeto implementa um simulador completo de comunicação digital de ponta a ponta desenvolvido em **Java 17** sob o paradigma de **Orientação a Objetos**. O sistema modela todo o pipeline de transmissão e recepção de dados digitais sobre um canal ruidoso, permitindo avaliar o impacto combinado das técnicas de **codificação de canal** e **modulação digital** sobre a **Taxa de Erro de Bits (BER)** e a **Eficiência Espectral** ($\text{bits/s/Hz}$).
+Este projeto implementa um simulador completo de comunicação digital de ponta a ponta desenvolvido em **Java 17** sob o paradigma de **Orientação a Objetos**. O sistema modela todo o pipeline de transmissão e recepção de dados digitais sobre um canal ruidoso, permitindo avaliar o impacto combinado das técnicas de **codificação de canal** e **modulação digital** sobre a **Taxa de Erro de Bits (BER)** e a **Eficiência Espectral** 
 
 O fluxo completo executado pelo simulador segue as etapas abaixo:
 

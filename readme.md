@@ -65,7 +65,7 @@ O código-fonte está organizado no pacote `br.unisinos.redes` e dividido em 6 c
 1. **Clone este repositório e acesse a pasta raiz:**
 
    ```
-   git clone <URL_DO_SEU_REPOSITORIO>
+   git clone https://github.com/GabrielHeyde/Simulador-de-Sistema-de-Transmiss-o-Digital.git
    cd simulador-transmissao-digital
    
    ```
